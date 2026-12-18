@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Revo Nando, S.Stat.
+# Hi, I'm Revo Nando
 
 **Statistician & Full-Stack Web Developer**
 Team Leader for Data Processing, IT, and Methodology at Badan Pusat Statistik (BPS) Kabupaten Kepahiang, Bengkulu, Indonesia
